@@ -1,1 +1,27 @@
-Welcome to the IoT-Biomedicaux wiki!
+# Projet IoT – Logbook
+
+Bienvenue sur le Wiki du projet **IoT avec ESP32 & Raspberry Pi**.  
+Ce Wiki documente chaque TP, l’état d’avancement, les résultats et les ressources utilisées.
+
+
+## Équipe
+- Wiame Bourjila  
+- Abdallah Hamrouni  
+- Manar Krid  
+- Dana Torrano  
+
+## Objectif
+Déployer un système IoT basé sur :
+- ESP32 programmés avec PlatformIO
+- Raspberry Pi configuré avec Node-RED et Mosquitto (MQTT Broker)
+
+## 🔗 Dépôt de code
+👉 [Lien vers le repo GitHub](https://github.com/manarkrid/IOT)
+
+
+---
+
+Navigation :
+- [TP1 – Setup ESP32 & Raspberry Pi](TP1)
+- [TP2 – Communication MQTT & Node-RED](TP2)
+- [Ressources](Ressources)

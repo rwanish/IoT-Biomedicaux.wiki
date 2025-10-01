@@ -7,7 +7,7 @@
 - Relever l’adresse MAC & IP du Raspberry Pi
 - Tester un montage simple (LED, bouton)
 
-## 📡 Adresses MAC des ESP32
+## Adresses MAC des ESP32
 | Membre   | Adresse MAC              |
 |----------|--------------------------|
 | Manar    | *(à compléter)*          |
@@ -21,7 +21,7 @@
 - **Login** : `iot` / `iotisis`  
 - **WiFi SSID** : `iot` / **MDP** : `iotisis`
 
-## 🔌 Étapes
+## Étapes
 - Brancher clavier + câbles blancs
 - `ip a` pour récupérer l’IP
 - Test connexion réseau

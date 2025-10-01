@@ -85,7 +85,7 @@ Résultat : Interface Node-RED opérationnelle
   Réception et exécution par les ESP32
   Retour d’état en temps réel sur le dashboard
 
-##Schéma de communication
+## Schéma de communication
 [ ESP32 capteur/actionneur ] 
           ⇅ (MQTT)
        [ Mosquitto Broker ]
@@ -94,7 +94,7 @@ Résultat : Interface Node-RED opérationnelle
           ⇅ (interface web)
    [ Dashboard - http://172.18.32.72:1880/ui ]
 
-##Conclusion TP2
+## Conclusion TP2
 - Configuration complète du Raspberry Pi en mode headless
 - Installation & configuration du broker MQTT (Mosquitto)
 - Mise en place de Node-RED avec authentification + palette Fuse
@@ -102,7 +102,7 @@ Résultat : Interface Node-RED opérationnelle
 - Communication MQTT bidirectionnelle ESP32 ↔ Raspberry Pi
 - Visualisation & contrôle via le dashboard Node-RED
 
-##Identifiants Raspberry Pi
+## Identifiants Raspberry Pi
 - User : iot
 - Password : Iot2025*
 - Passphrase : IOT2025*

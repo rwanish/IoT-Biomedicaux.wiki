@@ -22,6 +22,7 @@ const char *mqtt_server = "172.18.32.72";
 - Télécharger la palette → installer dans la palette "Fuse"
 - Importer / Sélectionner / Téléchargement
 - Noeud MQTT --- 
+```
 
 ## Raspberry Pi – Configuration complète
 1. Connexion initiale & récupération de l’IP

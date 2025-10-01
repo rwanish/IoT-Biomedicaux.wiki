@@ -86,6 +86,7 @@ Résultat : Interface Node-RED opérationnelle
   Retour d’état en temps réel sur le dashboard
 
 ## Schéma de communication
+```
 [ ESP32 capteur/actionneur ] 
           ⇅ (MQTT)
        [ Mosquitto Broker ]
@@ -93,6 +94,7 @@ Résultat : Interface Node-RED opérationnelle
           [ Node-RED ]
           ⇅ (interface web)
    [ Dashboard - http://172.18.32.72:1880/ui ]
+```
 
 ## Conclusion TP2
 - Configuration complète du Raspberry Pi en mode headless

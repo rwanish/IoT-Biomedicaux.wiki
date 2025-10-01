@@ -36,12 +36,12 @@
 - Utiliser notation: ex: IO105
 
 
-## 📸 Résultats
+## Résultats
 - Image de LED en marche : 
 ![image9](https://github.com/user-attachments/assets/7f2ace8b-0a8f-455d-b369-0219e74fe19c)
 ![image8](https://github.com/user-attachments/assets/f31ab9ab-b913-4466-85eb-2a9ae5bbed69)
 ![image5](https://github.com/user-attachments/assets/1d9021a5-9332-40c6-add5-cddf7cd3aa66)
 
-## 🔗 Ressources
+## Ressources
 - [ESP32 MAC Address](https://deepbluembedded.com/esp32-mac-address-get-change-arduino/)  
 - [ESP32 Pinout Reference](https://randomnerdtutorials.com/esp32-pinout-reference-gpios/)

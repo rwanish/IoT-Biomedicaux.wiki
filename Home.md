@@ -24,4 +24,5 @@ Déployer un système IoT basé sur :
 Navigation :
 - [TP1 – Setup ESP32 & Raspberry Pi](TP1)
 - [TP2 – Communication MQTT & Node-RED](TP2)
+- [TP3 – Parallélisation de tâches avec FreeRTOS, communication I2C entre deux ESP32 et tests de capteurs pour le projet](TP3)
 - [Photos](Photos)

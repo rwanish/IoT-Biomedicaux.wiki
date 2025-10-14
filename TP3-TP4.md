@@ -9,3 +9,6 @@ Possible matériel :
 * AI Chat
 * 2 Microphones (récepteur - émetteur) 
 * Caméra (peut-être)
+
+REMARQUE 
+Pour Node-RED 

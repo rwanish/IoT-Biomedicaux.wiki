@@ -12,7 +12,11 @@ Possible matériel :
 
 Diagnostic Détection
 
+Déclencher d'alarme lorsqu'il y a des cris 
+
 Détection Anomalies Environnement
+
+→ Montrer une interface ("test physique") en illustrant que le test a débuté (ex : bouton, LED qui s'allume, OLED)
 
 REMARQUE 
 Pour Node-RED 

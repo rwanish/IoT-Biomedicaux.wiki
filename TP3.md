@@ -6,7 +6,6 @@
 
 Possible matériel : 
 * Capteur "Sentiment"
-* GPS / Localisation
 * AI Chat
 * 2 Microphones (récepteur - émetteur) 
 * Caméra (peut-être)

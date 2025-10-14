@@ -10,5 +10,9 @@ Possible matériel :
 * 2 Microphones (récepteur - émetteur) 
 * Caméra (peut-être)
 
+Diagnostic Détection
+Détection Anomalies Environnement
+
 REMARQUE 
 Pour Node-RED 
+Exporter → Chargement d'un fichier .json

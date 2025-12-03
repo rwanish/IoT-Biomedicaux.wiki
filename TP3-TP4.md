@@ -8,7 +8,6 @@ Possible matériel :
 * Capteur d'affichage → Afficher "message" à la famille
 * Capteur sonore ("alarme")
 * Capteur "Sentiment"
-* AI Chat
 * 1 Microphone
 
 

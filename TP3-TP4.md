@@ -5,10 +5,12 @@
 "Accompagnement et soutiens aux patients par les technologies connectées"
 
 Possible matériel : 
+* Capteur d'affichage → Afficher "message" à la famille
+* Capteur sonore ("alarme")
 * Capteur "Sentiment"
 * AI Chat
-* 2 Microphones (récepteur - émetteur) 
-* Caméra (peut-être)
+* 1 Microphone
+
 
 Diagnostic Détection
 

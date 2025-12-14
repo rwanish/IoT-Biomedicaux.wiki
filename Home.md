@@ -16,11 +16,11 @@ Déployer un système IoT basé sur :
 - Raspberry Pi configuré avec Node-RED et Mosquitto (MQTT Broker)
 
 ## 🔗 Dépôt de code
-👉 [Lien vers le GitHub - Capteur Fréquence Cardiaque + Oxymeter Sensor](https://github.com/manarkrid/IOT)
+👉 [Lien vers le GitHub - Capteur Fréquence Cardiaque + Oxymeter Sensor](https://github.com/manarkrid/Iot_FCSPO2)
 
 👉 [Lien vers le GitHub - Capteur Gyroscope](https://github.com/abdallah-hamrouni/Gyloscope)
 
-👉 [Lien vers le GitHub - Capteur Accéléromètre] ()
+👉 [Lien vers le GitHub - Capteur Accéléromètre] (https://github.com/[wia-netizen/acc-l-rom-tre-](https://github.com/wia-netizen/acc-l-rom-tre-))
 ---
 
 Navigation :

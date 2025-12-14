@@ -20,7 +20,7 @@ Déployer un système IoT basé sur :
 
 👉 [Lien vers le GitHub - Capteur Gyroscope](https://github.com/abdallah-hamrouni/Gyloscope)
 
-👉 [Lien vers le GitHub - Capteur Accéléromètre] (https://github.com/[wia-netizen/acc-l-rom-tre-](https://github.com/wia-netizen/acc-l-rom-tre-))
+👉 [Lien vers le GitHub - Capteur Accéléromètre](https://github.com/wia-netizen/acc-l-rom-tre-))
 ---
 
 Navigation :

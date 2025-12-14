@@ -18,7 +18,7 @@ Déployer un système IoT basé sur :
 ## 🔗 Dépôt de code
 👉 [Lien vers le GitHub - Capteur Fréquence Cardiaque + Oxymeter Sensor](https://github.com/manarkrid/IOT)
 
-👉 [Lien vers le GitHub - Capteur Gyroscope] (https://github.com/abdallah-hamrouni/Gyloscope)
+👉 [Lien vers le GitHub - Capteur Gyroscope](https://github.com/abdallah-hamrouni/Gyloscope)
 
 👉 [Lien vers le GitHub - Capteur Accéléromètre] ()
 ---

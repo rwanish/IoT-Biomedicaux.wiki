@@ -78,11 +78,12 @@ Les troubles de la marche étant des biomarqueurs précoces du déclin cognitif,
 ## 📊 Flow Node-RED
 
 Le Flow Node-RED assure :
-- l’abonnement aux **topics MQTT** des trois ESP32,
-- la **visualisation temps réel** (FC, SpO₂, états de mouvement),
-- la **gestion des alertes** (chute détectée, anomalie physiologique).
+- l’abonnement aux **topics MQTT** publiés par les trois ESP32,
+- la **visualisation en temps réel** de la fréquence cardiaque (FC), de la SpO₂ et des états de mouvement,
+- la **gestion des alertes** lors d’événements critiques (chute détectée, anomalie physiologique).
 
-📁 Le flow est fourni dans un **dossier dédié** du dépôt GitHub et peut être importé directement dans Node-RED.
+📁 Le flow Node-RED est fourni dans un **dossier dédié** du dépôt GitHub (`node-red/node-red-flows-parkinson.json`) et peut être **importé directement** dans Node-RED.
+
 
 ---
 

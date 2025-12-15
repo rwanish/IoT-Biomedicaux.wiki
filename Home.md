@@ -22,6 +22,9 @@ Déployer un système IoT basé sur :
 
 👉 [Lien vers le GitHub - Capteur Accéléromètre](https://github.com/wia-netizen/acc-l-rom-tre-)
 
+👉 [Modèle IA déployé (TinyML) du capteur accéléromètre](https://github.com/abdallah-hamrouni/Mod-le_TinyML_acc-lerom-tre)
+
+👉 [Modèle IA déployé (TinyML) du capteur gyroscope](https://github.com/abdallah-hamrouni/Mod-le_TinyML_Gyroscope)
 
 Navigation :
 - [TP1 – Setup ESP32 & Raspberry Pi](TP1)

@@ -1,33 +1,110 @@
-# Projet IoT – Logbook
+# 🧠 Projet IoT – Monitoring Moteur & TinyML (Parkinson)
 
-Bienvenue sur le Wiki du projet **IoT avec ESP32 & Raspberry Pi**.  
-Ce Wiki documente chaque TP, l’état d’avancement, les résultats et les ressources utilisées.
+Bienvenue sur le **Wiki du projet IoT – Systèmes embarqués biomédicaux**.  
+Ce Wiki accompagne le dépôt GitHub public et documente l’architecture, le code source, les modèles d’IA et les choix techniques du projet.
 
+---
 
-## Équipe
+## Contexte du projet
+
+Ce projet vise à démontrer la faisabilité technique d’un **système IoT embarqué multi-capteurs** destiné au **monitoring des troubles moteurs chez les patients atteints de la maladie de Parkinson**.
+
+L’approche repose sur :
+- l’analyse des **troubles moteurs** (marche, chutes, mouvements anormaux),
+- le **monitoring physiologique** (fréquence cardiaque, SpO₂),
+- l’utilisation de **modèles TinyML embarqués** pour une inférence locale (edge computing),
+- une **architecture IoT complète** pour la centralisation et la visualisation des données.
+
+Les troubles de la marche étant des biomarqueurs précoces du déclin cognitif, ce système s’inscrit dans une logique de **dépistage précoce et d’aide à la décision clinique**.
+
+---
+
+## Objectifs techniques
+
+- Déployer **3 ESP32 spécialisés**, chacun associé à un capteur
+- Implémenter des **modèles TinyML embarqués** (Edge Impulse)
+- Assurer une **communication temps réel via MQTT**
+- Centraliser et visualiser les données avec **Node-RED**
+- Fournir un **code source clair, modulaire et réutilisable**
+
+---
+
+## Équipe projet
+
 - Wiame Bourjila  
 - Abdallah Hamrouni  
 - Manar Krid  
 - Dana Torrano  
 
-## Objectif
-Déployer un système IoT basé sur :
-- ESP32 programmés avec PlatformIO
-- Raspberry Pi configuré avec Node-RED et Mosquitto (MQTT Broker)
+---
 
-## 🔗 Dépôt de code
-👉 [Lien vers le GitHub - Capteur Fréquence Cardiaque + Oxymeter Sensor](https://github.com/manarkrid/Iot_FCSPO2)
+## Architecture globale du système
 
-👉 [Lien vers le GitHub - Capteur Gyroscope](https://github.com/abdallah-hamrouni/Gyloscope)
+[ Capteurs ]
+   ↓
+[ ESP32 ]
+   ↓  (MQTT)
+[ Broker Mosquitto ]
+   ↓
+[ Node-RED Dashboard ]
 
-👉 [Lien vers le GitHub - Capteur Accéléromètre](https://github.com/wia-netizen/acc-l-rom-tre-)
 
-👉 [Modèle IA déployé (TinyML) du capteur accéléromètre](https://github.com/abdallah-hamrouni/Mod-le_TinyML_acc-lerom-tre)
+- Chaque ESP32 publie ses données sur un **topic MQTT dédié**
+- Node-RED centralise, visualise et déclenche les alertes
+- Les modèles IA sont **exécutés localement** sur les ESP32 (TinyML)
 
-👉 [Modèle IA déployé (TinyML) du capteur gyroscope](https://github.com/abdallah-hamrouni/Mod-le_TinyML_Gyroscope)
+---
 
-Navigation :
-- [TP1 – Setup ESP32 & Raspberry Pi](TP1)
-- [TP2 – Communication MQTT & Node-RED](TP2)
-- [TP3 – Parallélisation de tâches avec FreeRTOS, communication I2C entre deux ESP32 et tests de capteurs pour le projet](TP3)
-- [Photos](Photos)
+## Dépôts GitHub – Code source
+
+### 🔗 ESP32 – Capteurs
+
+- ❤️ **Fréquence cardiaque & SpO₂ (MAX30102)**  
+  https://github.com/manarkrid/Iot_FCSPO2
+
+- 🧭 **Gyroscope – Analyse de la marche (MPU6050)**  
+  https://github.com/abdallah-hamrouni/Gyloscope
+
+- 🧍 **Accéléromètre – Détection de chute (MPU6050)**  
+  https://github.com/wia-netizen/acc-l-rom-tre-
+
+---
+
+### 🧠 Modèles IA – TinyML
+
+- 🤖 **Modèle TinyML – Accéléromètre**  
+  https://github.com/abdallah-hamrouni/Mod-le_TinyML_acc-lerom-tre
+
+- 🤖 **Modèle TinyML – Gyroscope**  
+  https://github.com/abdallah-hamrouni/Mod-le_TinyML_Gyroscope
+
+> Les modèles ont été entraînés avec **Edge Impulse**, puis exportés sous forme de **libraries Arduino** et intégrés aux projets ESP32 via PlatformIO.
+
+---
+
+## 📊 Flow Node-RED
+
+Le Flow Node-RED assure :
+- l’abonnement aux **topics MQTT** des trois ESP32,
+- la **visualisation temps réel** (FC, SpO₂, états de mouvement),
+- la **gestion des alertes** (chute détectée, anomalie physiologique).
+
+📁 Le flow est fourni dans un **dossier dédié** du dépôt GitHub et peut être importé directement dans Node-RED.
+
+---
+
+## 🧭 Navigation du Wiki
+
+- ▶️ [TP1 – Setup ESP32 & Raspberry Pi](TP1)  
+  Installation, prérequis et environnement de travail
+
+- ▶️ [TP2 – Communication MQTT & Node-RED](TP2)  
+  Topics MQTT, formats de messages, dashboards
+
+- ▶️ [TP3 – Parallélisation de tâches avec FreeRTOS, communication I2C entre deux ESP32 et tests de capteurs pour le projet](TP3)  
+  Multitâche, communication inter-capteurs et validation (pas fait : réflexion sur l'idée)
+
+- ▶️ [Photos & Démonstration](Photos)  
+  Prototypes et tests
+
+---

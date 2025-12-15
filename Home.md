@@ -82,7 +82,7 @@ Le Flow Node-RED assure :
 - la **visualisation en temps réel** de la fréquence cardiaque (FC), de la SpO₂ et des états de mouvement,
 - la **gestion des alertes** lors d’événements critiques (chute détectée, anomalie physiologique).
 
-📁 Le flow Node-RED est fourni dans un **dossier dédié** du dépôt GitHub (`node-red/node-red-flows-parkinson.json`) et peut être **importé directement** dans Node-RED.
+📁 Le flow Node-RED est fourni dans un **dossier dédié** du dépôt GitHub [`node-red/node-red-flows-parkinson.json`](https://github.com/rwanish/IoT-Biomedicaux/tree/main/node-red) et peut être **importé directement** dans Node-RED.
 
 
 ---

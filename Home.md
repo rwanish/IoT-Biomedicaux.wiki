@@ -95,7 +95,7 @@ Le Flow Node-RED assure :
 - ▶️ [TP2 – Communication MQTT & Node-RED](TP2)  
   Topics MQTT, formats de messages, dashboards
 
-- ▶️ [TP3 – Parallélisation de tâches avec FreeRTOS, communication I2C entre deux ESP32 et tests de capteurs pour le projet](TP3)  
+- ▶️ [TP3 – Parallélisation de tâches avec FreeRTOS, communication I2C entre deux ESP32 et tests de capteurs pour le projet](TP3 TP4)  
   Multitâche, communication inter-capteurs et validation (pas fait : réflexion sur l'idée)
 
 - ▶️ [Photos & Démonstration](Photos)  

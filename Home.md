@@ -39,14 +39,15 @@ Les troubles de la marche étant des biomarqueurs précoces du déclin cognitif,
 ---
 
 ## Architecture globale du système
+`[ Capteurs ]
+      ↓
+   [ ESP32 ]
+      ↓  MQTT
+[ Mosquitto ]
+      ↓
+ [ Node-RED ]
+`
 
-[ Capteurs ]
-   ↓
-[ ESP32 ]
-   ↓  (MQTT)
-[ Broker Mosquitto ]
-   ↓
-[ Node-RED Dashboard ]
 
 
 - Chaque ESP32 publie ses données sur un **topic MQTT dédié**
